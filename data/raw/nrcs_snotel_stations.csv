@@ -1,0 +1,744 @@
+#------------------------------------------------- WARNING --------------------------------------------
+# 
+# The data you have obtained from this automated Natural Resources Conservation Service 
+# database are subject to revision regardless of indicated Quality Assurance level. 
+# Data are released on condition that neither the NRCS nor the United States Government 
+# may be held liable for any damages resulting from its use. 
+# 
+# SNOTEL air temperature data contains a known bias. This bias is rooted in the sensor 
+# conversion equation and varies through the output range. Solutions are in development. 
+# For more information go to Air Temperature Bias Correction. 
+# 
+# Help and Tutorials: https://www.nrcs.usda.gov/sites/default/files/2023-03/Report%20Generator%20Help%20Guide.pdf
+# Air Temperature Bias Correction: https://www.nrcs.usda.gov/wps/portal/wcc/home/snowClimateMonitoring/temperature/temperatureBiasCorrection/
+# 
+# Support Contact: FPACITServiceDesk@usda.gov
+# 
+#------------------------------------------------------------------------------------------------------
+# 
+# Reporting Frequency: Daily
+# Date Range: 2026-12-04
+#
+# Data for the following site(s) are contained in this file:
+#
+#	SNOTEL 916: Albro Lake, MT
+#	SNOTEL 908: Alpine Meadows, WA
+#	SNOTEL 302: Aneroid Lake #2, OR
+#	SNOTEL 1000: Annie Springs, OR
+#	SNOTEL 304: Arbuckle Mtn, OR
+#	SNOTEL 306: Atlanta Summit, ID
+#	SNOTEL 307: Badger Pass, MT
+#	SNOTEL 311: Banfield Mountain, MT
+#	SNOTEL 312: Banner Summit, ID
+#	SNOTEL 313: Barker Lakes, MT
+#	SNOTEL 315: Basin Creek, MT
+#	SNOTEL 1190: Bassoo Peak, MT
+#	SNOTEL 318: Beagle Springs, MT
+#	SNOTEL 319: Bear Basin, ID
+#	SNOTEL 320: Bear Canyon, ID
+#	SNOTEL 1166: Bear Grass, OR
+#	SNOTEL 323: Bear Mountain, ID
+#	SNOTEL 324: Bear Saddle, ID
+#	SNOTEL 328: Beaver Creek, MT
+#	SNOTEL 990: Beaver Pass, WA
+#	SNOTEL 331: Beaver Reservoir, OR
+#	SNOTEL 338: Big Creek Summit, ID
+#	SNOTEL 341: Big Red Mountain, OR
+#	SNOTEL 343: Bigelow Camp, OR
+#	SNOTEL 344: Billie Creek Divide, OR
+#	SNOTEL 346: Bisson Creek, MT
+#	SNOTEL 347: Black Bear, MT
+#	SNOTEL 349: Black Pine, MT
+#	SNOTEL 1144: Blacktail Mtn, MT
+#	SNOTEL 351: Blazed Alder, OR
+#	SNOTEL 352: Blewett Pass, WA
+#	SNOTEL 355: Bloody Dick, MT
+#	SNOTEL 357: Blue Mountain Spring, OR
+#	SNOTEL 978: Bogus Basin, ID
+#	SNOTEL 359: Bostetter R.S., ID
+#	SNOTEL 360: Boulder Mountain, MT
+#	SNOTEL 361: Bourne, OR
+#	SNOTEL 362: Bowman Springs, OR
+#	SNOTEL 363: Box Canyon, MT
+#	SNOTEL 365: Brackett Creek, MT
+#	SNOTEL 1080: Brown Top, WA
+#	SNOTEL 370: Brundage Reservoir, ID
+#	SNOTEL 1107: Buckinghorse, WA
+#	SNOTEL 375: Bumping Ridge, WA
+#	SNOTEL 376: Bunchgrass Mdw, WA
+#	SNOTEL 942: Burnt Mountain, WA
+#	SNOTEL 981: Burnt Mtn, MT
+#	SNOTEL 1109: Calamity, WA
+#	SNOTEL 381: Calvert Creek, MT
+#	SNOTEL 382: Camas Creek Divide, ID
+#	SNOTEL 385: Carrot Basin, MT
+#	SNOTEL 388: Cascade Summit, OR
+#	SNOTEL 1085: Cayuse Pass, WA
+#	SNOTEL 395: Chemult Alternate, OR
+#	SNOTEL 1312: Chicago Ridge, MT
+#	SNOTEL 895: Chocolate Gulch, ID
+#	SNOTEL 398: Clackamas Lake, OR
+#	SNOTEL 401: Clear Lake, OR
+#	SNOTEL 403: Clover Meadow, MT
+#	SNOTEL 406: Cold Springs Camp, OR
+#	SNOTEL 407: Cole Creek, MT
+#	SNOTEL 410: Combination, MT
+#	SNOTEL 411: Cool Creek, ID
+#	SNOTEL 413: Copper Bottom, MT
+#	SNOTEL 414: Copper Camp, MT
+#	SNOTEL 418: Corral Pass, WA
+#	SNOTEL 1306: Couch Summit, ID
+#	SNOTEL 420: Cougar Mountain, WA
+#	SNOTEL 422: County Line, OR
+#	SNOTEL 423: Cozy Cove, ID
+#	SNOTEL 424: Crab Creek, ID
+#	SNOTEL 425: Crater Meadows, ID
+#	SNOTEL 1010: Crazyman Flat, OR
+#	SNOTEL 427: Crystal Lake, MT
+#	SNOTEL 919: Daisy Peak, MT
+#	SNOTEL 433: Daly Creek, MT
+#	SNOTEL 434: Daly Lake, OR
+#	SNOTEL 436: Darkhorse Lake, MT
+#	SNOTEL 437: Deadman Creek, MT
+#	SNOTEL 439: Deadwood Summit, ID
+#	SNOTEL 1319: Decline Creek, WA
+#	SNOTEL 1345: Deer Pass, WA
+#	SNOTEL 440: Derr., OR
+#	SNOTEL 442: Diamond Lake, OR
+#	SNOTEL 448: Divide, MT
+#	SNOTEL 450: Dollarhide Summit, ID
+#	SNOTEL 943: Dungeness, WA
+#	SNOTEL 458: Dupuyer Creek, MT
+#	SNOTEL 1105: East Boulder Mine, MT
+#	SNOTEL 998: Easy Pass, WA
+#	SNOTEL 464: Eilertson Meadows, OR
+#	SNOTEL 910: Elbow Lake, WA
+#	SNOTEL 466: Elk Butte, ID
+#	SNOTEL 1316: Elk Peak Alt, MT
+#	SNOTEL 469: Emery Creek, MT
+#	SNOTEL 470: Emigrant Springs, OR
+#	SNOTEL 471: Emigrant Summit, ID
+#	SNOTEL 1314: Fifteenmile, OR
+#	SNOTEL 1305: Fish Ck, ID
+#	SNOTEL 477: Fish Creek, OR
+#	SNOTEL 478: Fish Lake, WA
+#	SNOTEL 479: Fish Lk., OR
+#	SNOTEL 480: Fisher Creek, MT
+#	SNOTEL 482: Flattop Mtn., MT
+#	SNOTEL 483: Fourmile Lake, OR
+#	SNOTEL 484: Franklin Basin, ID
+#	SNOTEL 487: Frohner Meadow, MT
+#	SNOTEL 489: Galena, ID
+#	SNOTEL 490: Galena Summit, ID
+#	SNOTEL 492: Garfield R.S., ID
+#	SNOTEL 918: Garver Creek, MT
+#	SNOTEL 945: Gerber Reservoir, OR
+#	SNOTEL 493: Giveout, ID
+#	SNOTEL 1159: Gold Axe Camp, WA
+#	SNOTEL 494: Gold Center, OR
+#	SNOTEL 1256: Gold Mountain, WA
+#	SNOTEL 496: Graham Guard Sta., ID
+#	SNOTEL 500: Grave Creek, MT
+#	SNOTEL 502: Green Lake, WA
+#	SNOTEL 504: Greenpoint, OR
+#	SNOTEL 507: Grouse Camp, WA
+#	SNOTEL 510: Hand Creek, MT
+#	SNOTEL 515: Harts Pass, WA
+#	SNOTEL 516: Hawkins Lake, MT
+#	SNOTEL 520: Hemlock Butte, ID
+#	SNOTEL 988: Hidden Lake, ID
+#	SNOTEL 523: High Ridge, OR
+#	SNOTEL 524: Hilts Creek, ID
+#	SNOTEL 526: Hogg Pass, OR
+#	SNOTEL 529: Holland Meadows, OR
+#	SNOTEL 530: Hoodoo Basin, MT
+#	SNOTEL 1158: Howard Prairie, OR
+#	SNOTEL 534: Howell Canyon, ID
+#	SNOTEL 991: Hozomeen Camp, WA
+#	SNOTEL 928: Huckleberry Creek, WA
+#	SNOTEL 535: Humboldt Gulch, ID
+#	SNOTEL 537: Hyndman, ID
+#	SNOTEL 1338: Icicle Creek, WA
+#	SNOTEL 1129: Indian Rock, WA
+#	SNOTEL 545: Irish Taylor, OR
+#	SNOTEL 546: Island Park, ID
+#	SNOTEL 550: Jackson Peak, ID
+#	SNOTEL 1287: JL Meadow, MT
+#	SNOTEL 552: Jump Off Joe, OR
+#	SNOTEL 553: June Lake, WA
+#	SNOTEL 558: King Mountain, OR
+#	SNOTEL 562: Kraft Creek, MT
+#	SNOTEL 563: Lake Creek R.S., OR
+#	SNOTEL 568: Lakeview Ridge, MT
+#	SNOTEL 576: Lemhi Ridge, MT
+#	SNOTEL 578: Lick Creek, MT
+#	SNOTEL 584: Little Meadows, OR
+#	SNOTEL 588: Lolo Pass, ID
+#	SNOTEL 590: Lone Mountain, MT
+#	SNOTEL 591: Lone Pine, WA
+#	SNOTEL 1016: Long Valley, ID
+#	SNOTEL 594: Lookout, ID
+#	SNOTEL 599: Lost Horse, WA
+#	SNOTEL 600: Lost Lake, ID
+#	SNOTEL 601: Lost-Wood Divide, ID
+#	SNOTEL 603: Lower Twin, MT
+#	SNOTEL 604: Lubrecht Flume, MT
+#	SNOTEL 605: Lucky Strike, OR
+#	SNOTEL 606: Lyman Lake, WA
+#	SNOTEL 1069: Lynn Lake, WA
+#	SNOTEL 608: Madison Butte, OR
+#	SNOTEL 609: Madison Plateau, MT
+#	SNOTEL 610: Magic Mountain, ID
+#	SNOTEL 1347: Mahogany Creek, ID
+#	SNOTEL 613: Many Glacier, MT
+#	SNOTEL 614: Marion Forks, OR
+#	SNOTEL 999: Marten Ridge, WA
+#	SNOTEL 619: Mckenzie, OR
+#	SNOTEL 620: Meadow Lake, ID
+#	SNOTEL 897: Meadows Pass, WA
+#	SNOTEL 1011: MF Nooksack, WA
+#	SNOTEL 623: Mica Creek, ID
+#	SNOTEL 1079: Milk Shakes, OR
+#	SNOTEL 1322: Mill Creek, MT
+#	SNOTEL 627: Mill Creek Summit, ID
+#	SNOTEL 1084: Miller Woods, OR
+#	SNOTEL 635: Monument Peak, MT
+#	SNOTEL 636: Moonshine, ID
+#	SNOTEL 638: Moose Creek, ID
+#	SNOTEL 637: Mores Creek Summit, ID
+#	SNOTEL 639: Morgan Creek, ID
+#	SNOTEL 642: Morse Lake, WA
+#	SNOTEL 989: Moscow Mountain, ID
+#	SNOTEL 644: Moses Mtn, WA
+#	SNOTEL 645: Mosquito Ridge, ID
+#	SNOTEL 646: Moss Peak, MT
+#	SNOTEL 647: Moss Springs, OR
+#	SNOTEL 648: Mount Crag, WA
+#	SNOTEL 898: Mount Gardner, WA
+#	SNOTEL 649: Mount Lockhart, MT
+#	SNOTEL 650: Mountain Meadows, ID
+#	SNOTEL 941: Mowich, WA
+#	SNOTEL 651: Mt Hood Test Site, OR
+#	SNOTEL 653: Mt. Howard, OR
+#	SNOTEL 1126: Mt. Tebo, WA
+#	SNOTEL 1259: Muckamuck, WA
+#	SNOTEL 654: Mud Flat, ID
+#	SNOTEL 655: Mud Ridge, OR
+#	SNOTEL 656: Mule Creek, MT
+#	SNOTEL 1053: Myrtle Creek, ID
+#	SNOTEL 657: N Fk Elk Creek, MT
+#	SNOTEL 903: Nevada Ridge, MT
+#	SNOTEL 660: New Crescent Lake, OR
+#	SNOTEL 662: Nez Perce Camp, MT
+#	SNOTEL 664: Noisy Basin, MT
+#	SNOTEL 666: North Fork, OR
+#	SNOTEL 667: North Fork Jocko, MT
+#	SNOTEL 670: Northeast Entrance, MT
+#	SNOTEL 671: Ochoco Meadows, OR
+#	SNOTEL 672: Olallie Meadows, WA
+#	SNOTEL 1008: Onion Park, MT
+#	SNOTEL 677: Oxford Spring, ID
+#	SNOTEL 679: Paradise, WA
+#	SNOTEL 681: Park Creek Ridge, WA
+#	SNOTEL 687: Peavine Ridge, OR
+#	SNOTEL 1299: Pebble Creek, ID
+#	SNOTEL 1104: Pepper Creek, WA
+#	SNOTEL 1354: Perreau Meadows, ID
+#	SNOTEL 930: Peterson Meadows, MT
+#	SNOTEL 690: Pickfoot Creek, MT
+#	SNOTEL 1142: Pierce R.S., ID
+#	SNOTEL 692: Pigtail Peak, WA
+#	SNOTEL 693: Pike Creek, MT
+#	SNOTEL 695: Pine Creek Pass, ID
+#	SNOTEL 1263: Pinto Rock, WA
+#	SNOTEL 696: Placer Basin, MT
+#	SNOTEL 932: Poorman Creek, MT
+#	SNOTEL 699: Pope Ridge, WA
+#	SNOTEL 700: Porcupine, MT
+#	SNOTEL 702: Potato Hill, WA
+#	SNOTEL 704: Prairie, ID
+#	SNOTEL 782: Puhi Flat, ID
+#	SNOTEL 706: Quartz Mountain, OR
+#	SNOTEL 707: Quartz Peak, WA
+#	SNOTEL 1081: Ragged Mountain, ID
+#	SNOTEL 710: Railroad Overpass, OR
+#	SNOTEL 711: Rainy Pass, WA
+#	SNOTEL 712: Red Hill, OR
+#	SNOTEL 911: Rex River, WA
+#	SNOTEL 2029: Reynolds Creek, ID
+#	SNOTEL 719: Roaring River, OR
+#	SNOTEL 721: Rock Springs, OR
+#	SNOTEL 722: Rocker Peak, MT
+#	SNOTEL 917: Rocky Boy, MT
+#	SNOTEL 725: S Fork Shields, MT
+#	SNOTEL 929: Sacajawea, MT
+#	SNOTEL 726: Saddle Mountain, OR
+#	SNOTEL 727: Saddle Mtn., MT
+#	SNOTEL 728: Salmon Meadows, WA
+#	SNOTEL 729: Salt Creek Falls, OR
+#	SNOTEL 733: Santiam Jct., OR
+#	SNOTEL 734: Sasse Ridge, WA
+#	SNOTEL 1231: Satus Pass, WA
+#	SNOTEL 735: Savage Pass, ID
+#	SNOTEL 1068: Sawmill Ridge, WA
+#	SNOTEL 736: Schneider Meadows, OR
+#	SNOTEL 915: Schwartz Lake, ID
+#	SNOTEL 738: Schweitzer Basin, ID
+#	SNOTEL 740: Secesh Summit, ID
+#	SNOTEL 741: Sedgwick Peak, ID
+#	SNOTEL 743: Seine Creek, OR
+#	SNOTEL 1043: Sentinel Butte, WA
+#	SNOTEL 745: Sevenmile Marsh, OR
+#	SNOTEL 747: Shanghi Summit, ID
+#	SNOTEL 748: Sheep Canyon, WA
+#	SNOTEL 749: Sheep Mtn., ID
+#	SNOTEL 752: Sherwin, ID
+#	SNOTEL 753: Short Creek, MT
+#	SNOTEL 754: Shower Falls, MT
+#	SNOTEL 756: Silver Creek, OR
+#	SNOTEL 759: Silvies, OR
+#	SNOTEL 760: Skalkaho Summit, MT
+#	SNOTEL 1257: Skate Creek, WA
+#	SNOTEL 912: Skookum Creek, WA
+#	SNOTEL 1286: Slagamelt Lakes, MT
+#	SNOTEL 783: Sleeping Woman, MT
+#	SNOTEL 761: Slug Creek Divide, ID
+#	SNOTEL 926: Smiley Mountain, ID
+#	SNOTEL 1167: Smith Ridge, OR
+#	SNOTEL 767: Snow Mountain, OR
+#	SNOTEL 769: Soldier R.S., ID
+#	SNOTEL 770: Somsen Ranch, ID
+#	SNOTEL 985: Sourdough Gulch, WA
+#	SNOTEL 925: South Fork Bull Run, OR
+#	SNOTEL 774: South Mtn., ID
+#	SNOTEL 776: Spencer Meadow, WA
+#	SNOTEL 777: Spirit Lake, WA
+#	SNOTEL 984: Spruce Springs, WA
+#	SNOTEL 781: Spur Park, MT
+#	SNOTEL 787: Stahl Peak, MT
+#	SNOTEL 788: Stampede Pass, WA
+#	SNOTEL 789: Starr Ridge, OR
+#	SNOTEL 791: Stevens Pass, WA
+#	SNOTEL 792: Stickney Mill, ID
+#	SNOTEL 794: Strawberry, OR
+#	SNOTEL 1009: Stringer Creek, MT
+#	SNOTEL 1311: Stryker Basin, MT
+#	SNOTEL 901: Stuart Mountain, MT
+#	SNOTEL 800: Summer Rim, OR
+#	SNOTEL 801: Summit Lake, OR
+#	SNOTEL 1078: Sun Pass, OR
+#	SNOTEL 803: Sunset, ID
+#	SNOTEL 804: Surprise Lakes, WA
+#	SNOTEL 975: Swamp Creek, WA
+#	SNOTEL 1077: Swan Lake Mtn, OR
+#	SNOTEL 805: Swede Peak, ID
+#	SNOTEL 1012: Swift Creek, WA
+#	SNOTEL 810: Taylor Butte, OR
+#	SNOTEL 812: Taylor Green, OR
+#	SNOTEL 813: Tepee Creek, MT
+#	SNOTEL 815: Three Creeks Meadow, OR
+#	SNOTEL 817: Thunder Basin, WA
+#	SNOTEL 899: Tinkham Creek, WA
+#	SNOTEL 821: Tipton, OR
+#	SNOTEL 893: Tizer Basin, MT
+#	SNOTEL 1044: Toketee Airstrip, OR
+#	SNOTEL 824: Touchet, WA
+#	SNOTEL 1171: Trinity, WA
+#	SNOTEL 830: Trinity Mtn., ID
+#	SNOTEL 832: Trough, WA
+#	SNOTEL 835: Twelvemile Creek, MT
+#	SNOTEL 836: Twin Lakes, MT
+#	SNOTEL 841: Upper Wheeler, WA
+#	SNOTEL 979: Van Wyck, ID
+#	SNOTEL 845: Vienna Mine, ID
+#	SNOTEL 847: Waldron, MT
+#	SNOTEL 850: Warm Springs, MT
+#	SNOTEL 974: Waterhole, WA
+#	SNOTEL 909: Wells Creek, WA
+#	SNOTEL 855: West Branch, ID
+#	SNOTEL 924: West Yellowstone, MT
+#	SNOTEL 858: Whiskey Creek, MT
+#	SNOTEL 860: White Elephant, ID
+#	SNOTEL 862: White Mill, MT
+#	SNOTEL 863: White Pass E.S., WA
+#	SNOTEL 867: Wildhorse Divide, ID
+#	SNOTEL 871: Wilson Creek, ID
+#	SNOTEL 873: Wolf Creek, OR
+#	SNOTEL 876: Wood Creek, MT
+# 
+# Data items provided in this file:
+#
+# Element Name  Value Type  Function Type  Function Duration  Base Data  Measurement Units  Sensor Depth  Element Code  Description  
+# 
+# Quality Control flags included:
+#
+# Flag    Name                Description
+#  V      Valid               Validated Data
+#  N      No Profile          No profile for automated validation
+#  E      Edit                Edit, minor adjustment for sensor noise
+#  K      Estimate            Estimate
+#  C      Correction          A different equation has been applied to the original sensor voltage
+#  B      Back Estimate       Regression-based estimate for homogenizing collocated Snow Course and Snow Pillow data sets
+#  X      External Estimate   External estimate
+#  S      Suspect             Suspect data
+#  M      Missing             Value is missing
+# 
+# Quality Assurance flags included:
+#
+# Flag    Name                Description
+#  U      Unknown             Unknown
+#  R      Raw                 No Human Review
+#  P      Provisional         Preliminary Human Review
+#  A      Approved            Processing and Final Review Completed
+# 
+#------------------------------------------------------------------------------------------------------
+# 
+# Metadata Report
+#
+# As of: Dec 4, 2026, 10:28:10 PM GMT-08:00
+#
+Station Name,Station Id,State Code,Elevation,Latitude,Longitude,HUC4 (4-digit),HUC4 Name,Start Date,End Date
+Albro Lake,916,MT,8500,45.59723,-111.95902,1002,Missouri Headwaters,1996-09-01,2100-01-01
+Alpine Meadows,908,WA,3500,47.77957,-121.69847,1711,Puget Sound,1994-09-01,2100-01-01
+Aneroid Lake #2,302,OR,7430,45.21332,-117.19255,1706,Lower Snake,1980-10-01,2100-01-01
+Annie Springs,1000,OR,6020,42.87007,-122.16518,1801,Klamath-Northern California Coastal,2000-09-01,2100-01-01
+Arbuckle Mtn,304,OR,5770,45.19085,-119.25392,1707,Middle Columbia,1978-10-01,2100-01-01
+Atlanta Summit,306,ID,7570,43.75690,-115.23907,1705,Middle Snake,1978-10-01,2100-01-01
+Badger Pass,307,MT,6870,48.13091,-113.02311,1003,Missouri-Marias,1968-10-01,2100-01-01
+Banfield Mountain,311,MT,5580,48.57120,-115.44573,1701,Kootenai-Pend Oreille-Spokane,1968-10-01,2100-01-01
+Banner Summit,312,ID,7040,44.30342,-115.23447,1705,Middle Snake,1979-10-01,2100-01-01
+Barker Lakes,313,MT,8250,46.09713,-113.13038,1701,Kootenai-Pend Oreille-Spokane,1977-08-01,2100-01-01
+Basin Creek,315,MT,7120,45.79737,-112.52047,1701,Kootenai-Pend Oreille-Spokane,1976-10-01,2100-01-01
+Bassoo Peak,1190,MT,5130,47.85562,-114.75841,1701,Kootenai-Pend Oreille-Spokane,2011-10-12,2100-01-01
+Beagle Springs,318,MT,8880,44.47147,-112.98191,1002,Missouri Headwaters,1976-10-01,2100-01-01
+Bear Basin,319,ID,5350,44.95222,-116.14293,1706,Lower Snake,1979-10-01,2100-01-01
+Bear Canyon,320,ID,7920,43.74367,-113.93797,1704,Upper Snake,1979-10-01,2100-01-01
+Bear Grass,1166,OR,4720,44.32530,-122.09380,1709,Willamette,2011-07-18,2100-01-01
+Bear Mountain,323,ID,5460,48.30583,-116.07444,1701,Kootenai-Pend Oreille-Spokane,1979-10-01,2100-01-01
+Bear Saddle,324,ID,6170,44.60533,-116.98097,1705,Middle Snake,1979-10-01,2100-01-01
+Beaver Creek,328,MT,7820,44.94966,-111.35852,1002,Missouri Headwaters,1966-10-01,2100-01-01
+Beaver Pass,990,WA,3630,48.87930,-121.25550,1711,Puget Sound,2000-10-01,2100-01-01
+Beaver Reservoir,331,OR,5140,45.14532,-118.21900,1706,Lower Snake,1979-10-01,2100-01-01
+Big Creek Summit,338,ID,6550,44.62621,-115.79561,1706,Lower Snake,1979-10-01,2100-01-01
+Big Red Mountain,341,OR,6060,42.05257,-122.85487,1710,Oregon-Washington Coastal,1979-10-01,2100-01-01
+Bigelow Camp,343,OR,5130,42.07875,-123.34393,1710,Oregon-Washington Coastal,1979-10-01,2100-01-01
+Billie Creek Divide,344,OR,5280,42.40717,-122.26617,1801,Klamath-Northern California Coastal,1978-10-01,2100-01-01
+Bisson Creek,346,MT,4880,47.68386,-113.99895,1701,Kootenai-Pend Oreille-Spokane,1988-10-01,2100-01-01
+Black Bear,347,MT,8160,44.50832,-111.12803,1002,Missouri Headwaters,1967-10-01,2100-01-01
+Black Pine,349,MT,7170,46.41400,-113.43095,1701,Kootenai-Pend Oreille-Spokane,1965-10-01,2100-01-01
+Blacktail Mtn,1144,MT,5660,47.98317,-114.35443,1701,Kootenai-Pend Oreille-Spokane,2010-08-25,2100-01-01
+Blazed Alder,351,OR,3660,45.42870,-121.85605,1708,Lower Columbia,1979-10-01,2100-01-01
+Blewett Pass,352,WA,4240,47.35037,-120.67960,1702,Upper Columbia,1979-10-01,2100-01-01
+Bloody Dick,355,MT,7570,45.16507,-113.50099,1002,Missouri Headwaters,1976-10-01,2100-01-01
+Blue Mountain Spring,357,OR,5880,44.24767,-118.51722,1705,Middle Snake,1978-10-01,2100-01-01
+Bogus Basin,978,ID,6370,43.76377,-116.09685,1705,Middle Snake,1999-09-21,2100-01-01
+Bostetter R.S.,359,ID,7530,42.16442,-114.19272,1704,Upper Snake,1979-10-01,2100-01-01
+Boulder Mountain,360,MT,7890,46.55960,-111.28973,1003,Missouri-Marias,1976-10-01,2100-01-01
+Bourne,361,OR,5850,44.83052,-118.18787,1705,Middle Snake,1978-10-01,2100-01-01
+Bowman Springs,362,OR,4550,45.36428,-118.46715,1707,Middle Columbia,1978-10-01,2100-01-01
+Box Canyon,363,MT,6720,45.27178,-110.24899,1007,Upper Yellowstone,1976-10-01,2100-01-01
+Brackett Creek,365,MT,7370,45.89107,-110.93851,1007,Upper Yellowstone,1992-08-01,2100-01-01
+Brown Top,1080,WA,5850,48.92753,-121.19717,1711,Puget Sound,2009-09-15,2100-01-01
+Brundage Reservoir,370,ID,6280,45.04315,-116.13253,1706,Lower Snake,1985-10-01,2100-01-01
+Buckinghorse,1107,WA,4850,47.70860,-123.45747,1711,Puget Sound,2008-06-19,2100-01-01
+Bumping Ridge,375,WA,4600,46.81003,-121.33058,1703,Yakima,1978-10-01,2100-01-01
+Bunchgrass Mdw,376,WA,5020,48.68688,-117.17633,1701,Kootenai-Pend Oreille-Spokane,1979-10-01,2100-01-01
+Burnt Mountain,942,WA,4160,47.04440,-121.94032,1711,Puget Sound,1999-07-01,2100-01-01
+Burnt Mtn,981,MT,5920,45.24010,-109.45961,1007,Upper Yellowstone,2000-09-30,2100-01-01
+Calamity,1109,WA,2510,45.90362,-122.21633,1708,Lower Columbia,2008-08-21,2100-01-01
+Calvert Creek,381,MT,6410,45.88380,-113.32553,1002,Missouri Headwaters,1974-10-01,2100-01-01
+Camas Creek Divide,382,ID,5720,43.26548,-115.34530,1704,Upper Snake,1991-10-01,2100-01-01
+Carrot Basin,385,MT,9200,44.96192,-111.29403,1002,Missouri Headwaters,1966-10-01,2100-01-01
+Cascade Summit,388,OR,5100,43.59042,-122.06010,1709,Willamette,1979-10-01,2100-01-01
+Cayuse Pass,1085,WA,5260,46.86956,-121.53434,1711,Puget Sound,2006-10-01,2100-01-01
+Chemult Alternate,395,OR,4850,43.22625,-121.80662,1801,Klamath-Northern California Coastal,1979-10-01,2100-01-01
+Chicago Ridge,1312,MT,5700,48.06224,-115.69748,1701,Kootenai-Pend Oreille-Spokane,2022-08-22,2100-01-01
+Chocolate Gulch,895,ID,6310,43.76850,-114.41812,1704,Upper Snake,1992-10-01,2100-01-01
+Clackamas Lake,398,OR,3400,45.09658,-121.75443,1709,Willamette,1979-10-01,2100-01-01
+Clear Lake,401,OR,3810,45.18832,-121.69160,1707,Middle Columbia,1979-10-01,2100-01-01
+Clover Meadow,403,MT,8770,45.01788,-111.84560,1002,Missouri Headwaters,1971-10-01,2100-01-01
+Cold Springs Camp,406,OR,5940,42.53305,-122.17683,1801,Klamath-Northern California Coastal,1979-10-01,2100-01-01
+Cole Creek,407,MT,7910,45.19405,-109.34548,1007,Upper Yellowstone,1960-10-01,2100-01-01
+Combination,410,MT,5620,46.46523,-113.39358,1701,Kootenai-Pend Oreille-Spokane,1965-10-01,2100-01-01
+Cool Creek,411,ID,6320,46.76361,-115.29528,1706,Lower Snake,1983-10-01,2100-01-01
+Copper Bottom,413,MT,5200,47.05678,-112.59500,1701,Kootenai-Pend Oreille-Spokane,1978-10-01,2100-01-01
+Copper Camp,414,MT,6980,47.08158,-112.72955,1701,Kootenai-Pend Oreille-Spokane,1978-10-01,2100-01-01
+Corral Pass,418,WA,5810,47.01872,-121.46464,1711,Puget Sound,1979-10-01,2100-01-01
+Couch Summit,1306,ID,6780,43.51762,-114.80214,1705,Middle Snake,2021-10-07,2100-01-01
+Cougar Mountain,420,WA,3210,47.27666,-121.67138,1711,Puget Sound,1979-10-01,2100-01-01
+County Line,422,OR,4840,45.19107,-118.55015,1706,Lower Snake,1979-10-01,2100-01-01
+Cozy Cove,423,ID,5410,44.28846,-115.65508,1705,Middle Snake,1978-10-01,2100-01-01
+Crab Creek,424,ID,6870,44.43700,-111.99384,1704,Upper Snake,1979-10-01,2100-01-01
+Crater Meadows,425,ID,5960,46.56394,-115.28903,1706,Lower Snake,1983-10-01,2100-01-01
+Crazyman Flat,1010,OR,6190,42.63810,-120.94917,1801,Klamath-Northern California Coastal,2001-09-01,2100-01-01
+Crystal Lake,427,MT,6130,46.78936,-109.51202,1004,Missouri-Musselshell,1967-09-01,2100-01-01
+Daisy Peak,919,MT,7590,46.66858,-110.33022,1004,Missouri-Musselshell,1977-09-01,2100-01-01
+Daly Creek,433,MT,5780,46.18367,-113.85330,1701,Kootenai-Pend Oreille-Spokane,1966-10-01,2100-01-01
+Daly Lake,434,OR,3690,44.52147,-122.08718,1709,Willamette,1978-10-01,2100-01-01
+Darkhorse Lake,436,MT,8930,45.17368,-113.58460,1002,Missouri Headwaters,1977-08-01,2100-01-01
+Deadman Creek,437,MT,6440,46.79279,-110.67545,1003,Missouri-Marias,1966-10-01,2100-01-01
+Deadwood Summit,439,ID,6990,44.54492,-115.56386,1705,Middle Snake,1978-10-01,2100-01-01
+Decline Creek,1319,WA,4480,48.23594,-121.45500,1711,Puget Sound,2018-11-21,2100-01-01
+Deer Pass,1345,WA,3360,48.33250,-121.72133,1711,Puget Sound,2020-12-29,2100-01-01
+Derr.,440,OR,5850,44.44650,-119.93012,1707,Middle Columbia,1979-10-01,2100-01-01
+Diamond Lake,442,OR,5280,43.18787,-122.14003,1710,Oregon-Washington Coastal,1979-10-01,2100-01-01
+Divide,448,MT,7770,44.79317,-112.05645,1002,Missouri Headwaters,1971-01-01,2100-01-01
+Dollarhide Summit,450,ID,8390,43.60250,-114.67417,1704,Upper Snake,1979-10-01,2100-01-01
+Dungeness,943,WA,3990,47.87220,-123.07879,1711,Puget Sound,1998-10-01,2100-01-01
+Dupuyer Creek,458,MT,5740,48.06341,-112.75730,1003,Missouri-Marias,1982-10-01,2100-01-01
+East Boulder Mine,1105,MT,6310,45.50381,-110.08019,1007,Upper Yellowstone,2008-06-19,2100-01-01
+Easy Pass,998,WA,5280,48.85933,-121.43895,1711,Puget Sound,2008-09-19,2100-01-01
+Eilertson Meadows,464,OR,5510,44.86887,-118.11387,1705,Middle Snake,1979-10-01,2100-01-01
+Elbow Lake,910,WA,3050,48.69092,-121.90893,1711,Puget Sound,1995-08-24,2100-01-01
+Elk Butte,466,ID,5680,46.83998,-116.12233,1706,Lower Snake,1982-10-01,2100-01-01
+Elk Peak Alt,1316,MT,7820,46.47617,-110.72148,1003,Missouri-Marias,2023-07-13,2100-01-01
+Emery Creek,469,MT,4340,48.43412,-113.93725,1701,Kootenai-Pend Oreille-Spokane,1975-10-01,2100-01-01
+Emigrant Springs,470,OR,3790,45.55808,-118.45385,1707,Middle Columbia,1979-10-01,2100-01-01
+Emigrant Summit,471,ID,7390,42.36055,-111.56085,1601,Bear,1979-10-01,2100-01-01
+Fifteenmile,1314,OR,5970,45.35265,-121.53000,1707,Middle Columbia,2022-09-21,2100-01-01
+Fish Ck,1305,ID,6380,43.55545,-113.71931,1704,Upper Snake,2021-09-29,2100-01-01
+Fish Creek,477,OR,7700,42.70993,-118.63219,1712,Oregon Closed Basins,1978-10-01,2100-01-01
+Fish Lake,478,WA,3440,47.53565,-121.08553,1703,Yakima,1979-10-01,2100-01-01
+Fish Lk.,479,OR,4660,42.38010,-122.34943,1710,Oregon-Washington Coastal,1979-10-01,2100-01-01
+Fisher Creek,480,MT,9110,45.06235,-109.94488,1007,Upper Yellowstone,1966-10-01,2100-01-01
+Flattop Mtn.,482,MT,6280,48.80225,-113.85713,1701,Kootenai-Pend Oreille-Spokane,1969-10-01,2100-01-01
+Fourmile Lake,483,OR,5970,42.43933,-122.22880,1801,Klamath-Northern California Coastal,1978-10-01,2100-01-01
+Franklin Basin,484,ID,8140,42.05050,-111.60120,1601,Bear,1978-10-01,2100-01-01
+Frohner Meadow,487,MT,6520,46.43545,-112.19277,1003,Missouri-Marias,1967-10-01,2100-01-01
+Galena,489,ID,7470,43.87722,-114.67250,1704,Upper Snake,1979-10-01,2100-01-01
+Galena Summit,490,ID,8790,43.87497,-114.71363,1704,Upper Snake,1978-10-01,2100-01-01
+Garfield R.S.,492,ID,6580,43.61040,-113.93080,1704,Upper Snake,1979-10-01,2100-01-01
+Garver Creek,918,MT,4250,48.97523,-115.81915,1701,Kootenai-Pend Oreille-Spokane,1968-10-01,2100-01-01
+Gerber Reservoir,945,OR,4880,42.20620,-121.13340,1801,Klamath-Northern California Coastal,1998-10-01,2100-01-01
+Giveout,493,ID,6940,42.41320,-111.16630,1601,Bear,1979-10-01,2100-01-01
+Gold Axe Camp,1159,WA,5380,48.95160,-118.98640,1702,Upper Columbia,2010-10-01,2100-01-01
+Gold Center,494,OR,5400,44.76380,-118.31170,1707,Middle Columbia,1979-10-01,2100-01-01
+Gold Mountain,1256,WA,4500,48.19253,-118.45715,1702,Upper Columbia,2010-10-08,2100-01-01
+Graham Guard Sta.,496,ID,5690,43.95380,-115.27387,1705,Middle Snake,1978-10-01,2100-01-01
+Grave Creek,500,MT,4350,48.91453,-114.76663,1701,Kootenai-Pend Oreille-Spokane,1968-10-01,2100-01-01
+Green Lake,502,WA,5920,46.54741,-121.17093,1703,Yakima,1981-10-01,2100-01-01
+Greenpoint,504,OR,3320,45.62237,-121.70415,1707,Middle Columbia,1978-10-01,2100-01-01
+Grouse Camp,507,WA,5390,47.28107,-120.48771,1703,Yakima,1979-10-01,2100-01-01
+Hand Creek,510,MT,5030,48.30754,-114.84075,1701,Kootenai-Pend Oreille-Spokane,1976-10-01,2100-01-01
+Harts Pass,515,WA,6490,48.72047,-120.65860,1711,Puget Sound,1979-10-01,2100-01-01
+Hawkins Lake,516,MT,6460,48.97240,-115.95344,1701,Kootenai-Pend Oreille-Spokane,1968-10-01,2100-01-01
+Hemlock Butte,520,ID,5800,46.48111,-115.63361,1706,Lower Snake,1982-10-01,2100-01-01
+Hidden Lake,988,ID,5000,48.89368,-116.75743,1701,Kootenai-Pend Oreille-Spokane,2000-09-20,2100-01-01
+High Ridge,523,OR,4900,45.69682,-118.10657,1707,Middle Columbia,1978-10-01,2100-01-01
+Hilts Creek,524,ID,8090,44.01896,-113.47242,1704,Upper Snake,1979-10-01,2100-01-01
+Hogg Pass,526,OR,4800,44.42042,-121.85655,1709,Willamette,1978-10-01,2100-01-01
+Holland Meadows,529,OR,4930,43.66917,-122.56877,1709,Willamette,1979-10-01,2100-01-01
+Hoodoo Basin,530,MT,6060,46.97511,-115.03486,1701,Kootenai-Pend Oreille-Spokane,1966-10-01,2100-01-01
+Howard Prairie,1158,OR,4580,42.21500,-122.37130,1801,Klamath-Northern California Coastal,2012-09-26,2100-01-01
+Howell Canyon,534,ID,8010,42.32029,-113.61587,1704,Upper Snake,1978-10-01,2100-01-01
+Hozomeen Camp,991,WA,1680,48.98075,-121.07976,1711,Puget Sound,2000-10-01,2100-01-01
+Huckleberry Creek,928,WA,2250,47.06565,-121.58778,1711,Puget Sound,1997-10-01,2100-01-01
+Humboldt Gulch,535,ID,4260,47.53178,-115.77643,1701,Kootenai-Pend Oreille-Spokane,1978-10-01,2100-01-01
+Hyndman,537,ID,7590,43.71077,-114.15894,1704,Upper Snake,1979-10-01,2100-01-01
+Icicle Creek,1338,WA,4550,47.59404,-120.88255,1702,Upper Columbia,2026-08-28,2100-01-01
+Indian Rock,1129,WA,5320,45.99077,-120.80768,1707,Middle Columbia,2008-10-01,2100-01-01
+Irish Taylor,545,OR,5540,43.80368,-121.94793,1707,Middle Columbia,1978-10-01,2100-01-01
+Island Park,546,ID,6300,44.42030,-111.38512,1704,Upper Snake,1979-10-01,2100-01-01
+Jackson Peak,550,ID,7060,44.05092,-115.44322,1705,Middle Snake,1979-10-01,2100-01-01
+JL Meadow,1287,MT,8750,44.77665,-113.12217,1002,Missouri Headwaters,2017-10-13,2100-01-01
+Jump Off Joe,552,OR,3530,44.38605,-122.16683,1709,Willamette,1978-10-01,2100-01-01
+June Lake,553,WA,3440,46.14778,-122.15413,1708,Lower Columbia,1980-10-01,2100-01-01
+King Mountain,558,OR,4340,42.72395,-123.20037,1710,Oregon-Washington Coastal,1979-10-01,2100-01-01
+Kraft Creek,562,MT,4770,47.42749,-113.77515,1701,Kootenai-Pend Oreille-Spokane,1979-10-01,2100-01-01
+Lake Creek R.S.,563,OR,5250,44.21007,-118.63752,1705,Middle Snake,1978-10-01,2100-01-01
+Lakeview Ridge,568,MT,7340,44.58907,-111.82498,1002,Missouri Headwaters,1960-10-01,2100-01-01
+Lemhi Ridge,576,MT,8080,44.99380,-113.44399,1002,Missouri Headwaters,1971-01-01,2100-01-01
+Lick Creek,578,MT,6880,45.50410,-110.96625,1002,Missouri Headwaters,1963-10-01,2100-01-01
+Little Meadows,584,OR,4020,44.61297,-122.22565,1709,Willamette,1978-10-01,2100-01-01
+Lolo Pass,588,ID,5280,46.63448,-114.58072,1701,Kootenai-Pend Oreille-Spokane,1982-10-01,2100-01-01
+Lone Mountain,590,MT,8820,45.27412,-111.42692,1002,Missouri Headwaters,1988-10-01,2100-01-01
+Lone Pine,591,WA,3940,46.27143,-121.96288,1708,Lower Columbia,1978-10-01,2100-01-01
+Long Valley,1016,ID,4890,44.78835,-116.08878,1705,Middle Snake,2001-10-01,2100-01-01
+Lookout,594,ID,5180,47.45749,-115.70457,1701,Kootenai-Pend Oreille-Spokane,1978-10-01,2100-01-01
+Lost Horse,599,WA,5100,46.35754,-121.08090,1703,Yakima,1989-10-01,2100-01-01
+Lost Lake,600,ID,6090,47.08090,-115.96040,1706,Lower Snake,1979-10-01,2100-01-01
+Lost-Wood Divide,601,ID,7870,43.82441,-114.26404,1704,Upper Snake,1979-10-01,2100-01-01
+Lower Twin,603,MT,7920,45.50871,-111.92288,1002,Missouri Headwaters,1976-10-01,2100-01-01
+Lubrecht Flume,604,MT,4690,46.88293,-113.32228,1701,Kootenai-Pend Oreille-Spokane,1970-10-01,2100-01-01
+Lucky Strike,605,OR,4970,45.27478,-118.84790,1707,Middle Columbia,1978-10-01,2100-01-01
+Lyman Lake,606,WA,5990,48.19798,-120.91678,1702,Upper Columbia,1978-10-01,2100-01-01
+Lynn Lake,1069,WA,3900,47.20172,-121.77972,1711,Puget Sound,2007-08-30,2100-01-01
+Madison Butte,608,OR,5150,45.10513,-119.49585,1707,Middle Columbia,1979-10-01,2100-01-01
+Madison Plateau,609,MT,7710,44.58623,-111.11627,1002,Missouri Headwaters,1967-10-01,2100-01-01
+Magic Mountain,610,ID,6940,42.18071,-114.28665,1704,Upper Snake,1979-10-01,2100-01-01
+Mahogany Creek,1347,ID,8390,44.18159,-113.74488,1706,Lower Snake,2026-08-09,2100-01-01
+Many Glacier,613,MT,4930,48.79698,-113.67050,0904,Saskatchewan River,1976-10-01,2100-01-01
+Marion Forks,614,OR,2590,44.59397,-121.97365,1709,Willamette,1979-10-01,2100-01-01
+Marten Ridge,999,WA,3520,48.76292,-121.69823,1711,Puget Sound,2006-07-01,2100-01-01
+Mckenzie,619,OR,4770,44.21030,-121.87292,1709,Willamette,1979-10-01,2100-01-01
+Meadow Lake,620,ID,9190,44.43655,-113.31815,1706,Lower Snake,1979-10-01,2100-01-01
+Meadows Pass,897,WA,3230,47.28312,-121.47197,1711,Puget Sound,1993-10-01,2100-01-01
+MF Nooksack,1011,WA,4940,48.82441,-121.92947,1711,Puget Sound,2002-10-01,2100-01-01
+Mica Creek,623,ID,4480,47.15045,-116.26643,1701,Kootenai-Pend Oreille-Spokane,1989-10-01,2100-01-01
+Milk Shakes,1079,OR,5580,45.98210,-117.94883,1707,Middle Columbia,2007-05-12,2100-01-01
+Mill Creek,1322,MT,7420,45.26300,-110.40501,1007,Upper Yellowstone,2025-07-11,2100-01-01
+Mill Creek Summit,627,ID,8780,44.47212,-114.48992,1706,Lower Snake,1978-10-01,2100-01-01
+Miller Woods,1084,OR,420,45.24755,-123.27563,1709,Willamette,2006-09-22,2100-01-01
+Monument Peak,635,MT,8740,45.21759,-110.23700,1007,Upper Yellowstone,1976-10-01,2100-01-01
+Moonshine,636,ID,7490,44.41478,-113.39814,1704,Upper Snake,1979-10-01,2100-01-01
+Moose Creek,638,ID,6170,45.67008,-113.95315,1706,Lower Snake,1979-10-01,2100-01-01
+Mores Creek Summit,637,ID,6090,43.93200,-115.66588,1705,Middle Snake,1978-09-30,2100-01-01
+Morgan Creek,639,ID,7620,44.84237,-114.26871,1706,Lower Snake,1979-10-01,2100-01-01
+Morse Lake,642,WA,5400,46.90585,-121.48270,1703,Yakima,1978-10-01,2100-01-01
+Moscow Mountain,989,ID,4700,46.80500,-116.85350,1706,Lower Snake,2000-10-01,2100-01-01
+Moses Mtn,644,WA,5470,48.36166,-119.08158,1702,Upper Columbia,1991-10-01,2100-01-01
+Mosquito Ridge,645,ID,5270,48.05726,-116.23055,1701,Kootenai-Pend Oreille-Spokane,1978-10-01,2100-01-01
+Moss Peak,646,MT,6760,47.68497,-113.96239,1701,Kootenai-Pend Oreille-Spokane,1961-04-01,2100-01-01
+Moss Springs,647,OR,5760,45.27173,-117.68747,1706,Lower Snake,1979-10-01,2100-01-01
+Mount Crag,648,WA,3960,47.76370,-123.02600,1711,Puget Sound,1989-10-01,2100-01-01
+Mount Gardner,898,WA,2930,47.35768,-121.56812,1711,Puget Sound,1993-10-01,2100-01-01
+Mount Lockhart,649,MT,6430,47.91727,-112.82380,1003,Missouri-Marias,1968-10-01,2100-01-01
+Mountain Meadows,650,ID,6340,45.69694,-115.22972,1706,Lower Snake,1979-10-01,2100-01-01
+Mowich,941,WA,3170,46.92833,-121.95232,1711,Puget Sound,1998-09-30,2100-01-01
+Mt Hood Test Site,651,OR,5380,45.32097,-121.71580,1708,Lower Columbia,1979-10-01,2100-01-01
+Mt. Howard,653,OR,7840,45.26514,-117.17377,1706,Lower Snake,1979-10-01,2100-01-01
+Mt. Tebo,1126,WA,3380,47.46061,-123.41219,1711,Puget Sound,2020-07-08,2100-01-01
+Muckamuck,1259,WA,4470,48.58526,-119.86624,1702,Upper Columbia,2014-06-10,2100-01-01
+Mud Flat,654,ID,5750,42.60040,-116.55925,1705,Middle Snake,1979-10-01,2100-01-01
+Mud Ridge,655,OR,4070,45.25362,-121.73673,1708,Lower Columbia,1978-10-01,2100-01-01
+Mule Creek,656,MT,8300,45.40957,-112.95927,1002,Missouri Headwaters,1977-10-01,2100-01-01
+Myrtle Creek,1053,ID,3540,48.72263,-116.46312,1701,Kootenai-Pend Oreille-Spokane,2003-10-01,2100-01-01
+N Fk Elk Creek,657,MT,6180,46.87160,-113.27725,1701,Kootenai-Pend Oreille-Spokane,1967-10-01,2100-01-01
+Nevada Ridge,903,MT,7030,46.84234,-112.50787,1701,Kootenai-Pend Oreille-Spokane,1977-10-01,2100-01-01
+New Crescent Lake,660,OR,4910,43.51185,-121.97982,1707,Middle Columbia,1979-10-01,2100-01-01
+Nez Perce Camp,662,MT,5670,45.73107,-114.48075,1701,Kootenai-Pend Oreille-Spokane,1967-10-01,2100-01-01
+Noisy Basin,664,MT,6070,48.15668,-113.94630,1701,Kootenai-Pend Oreille-Spokane,1961-04-01,2100-01-01
+North Fork,666,OR,3070,45.55050,-122.00283,1708,Lower Columbia,1978-10-01,2100-01-01
+North Fork Jocko,667,MT,6110,47.27258,-113.75631,1701,Kootenai-Pend Oreille-Spokane,1961-04-01,2100-01-01
+Northeast Entrance,670,MT,7420,45.00568,-110.01411,1007,Upper Yellowstone,1937-10-01,2100-01-01
+Ochoco Meadows,671,OR,5430,44.42917,-120.33110,1707,Middle Columbia,1979-10-01,2100-01-01
+Olallie Meadows,672,WA,4010,47.37406,-121.44213,1711,Puget Sound,1979-10-01,2100-01-01
+Onion Park,1008,MT,7420,46.91348,-110.85360,1003,Missouri-Marias,1992-10-01,2100-01-01
+Oxford Spring,677,ID,6790,42.26024,-112.12523,1601,Bear,1979-10-01,2100-01-01
+Paradise,679,WA,5150,46.78266,-121.74767,1711,Puget Sound,1979-10-01,2100-01-01
+Park Creek Ridge,681,WA,4610,48.44488,-120.91551,1702,Upper Columbia,1978-10-01,2100-01-01
+Peavine Ridge,687,OR,3420,45.04148,-121.93252,1709,Willamette,1979-10-01,2100-01-01
+Pebble Creek,1299,ID,6520,42.76740,-112.10648,1704,Upper Snake,2021-06-17,2100-01-01
+Pepper Creek,1104,WA,2140,46.10242,-121.95555,1708,Lower Columbia,2007-08-15,2100-01-01
+Perreau Meadows,1354,ID,8580,45.13426,-114.06693,1706,Lower Snake,2026-09-15,2100-01-01
+Peterson Meadows,930,MT,7190,46.12588,-113.30792,1701,Kootenai-Pend Oreille-Spokane,1965-10-01,2100-01-01
+Pickfoot Creek,690,MT,6680,46.57969,-111.26812,1003,Missouri-Marias,1977-06-01,2100-01-01
+Pierce R.S.,1142,ID,3080,46.49597,-115.79570,1706,Lower Snake,2009-09-29,2100-01-01
+Pigtail Peak,692,WA,5800,46.62153,-121.38643,1703,Yakima,1979-10-01,2100-01-01
+Pike Creek,693,MT,5930,48.30305,-113.32868,1003,Missouri-Marias,1960-10-01,2100-01-01
+Pine Creek Pass,695,ID,6710,43.56998,-111.21157,1704,Upper Snake,1988-10-01,2100-01-01
+Pinto Rock,1263,WA,4450,46.32318,-121.94219,1708,Lower Columbia,2014-10-01,2100-01-01
+Placer Basin,696,MT,8790,45.41905,-110.08844,1007,Upper Yellowstone,1976-10-01,2100-01-01
+Poorman Creek,932,MT,5050,48.12632,-115.62340,1701,Kootenai-Pend Oreille-Spokane,1968-10-01,2100-01-01
+Pope Ridge,699,WA,3590,47.99090,-120.56622,1702,Upper Columbia,1979-10-01,2100-01-01
+Porcupine,700,MT,6480,46.11192,-110.46960,1007,Upper Yellowstone,1975-10-01,2100-01-01
+Potato Hill,702,WA,4480,46.34970,-121.51415,1708,Lower Columbia,1980-10-01,2100-01-01
+Prairie,704,ID,4800,43.50513,-115.57300,1705,Middle Snake,1979-10-01,2100-01-01
+Puhi Flat,782,ID,6240,44.77091,-116.24805,1705,Middle Snake,1979-10-01,2100-01-01
+Quartz Mountain,706,OR,5710,42.31923,-120.82533,1801,Klamath-Northern California Coastal,1979-10-01,2100-01-01
+Quartz Peak,707,WA,4710,47.87927,-117.08938,1701,Kootenai-Pend Oreille-Spokane,1985-10-01,2100-01-01
+Ragged Mountain,1081,ID,4210,47.85583,-117.03667,1701,Kootenai-Pend Oreille-Spokane,2006-08-22,2100-01-01
+Railroad Overpass,710,OR,2680,43.65887,-122.21272,1709,Willamette,1980-10-01,2100-01-01
+Rainy Pass,711,WA,4880,48.51865,-120.73580,1711,Puget Sound,1979-10-01,2100-01-01
+Red Hill,712,OR,4410,45.46430,-121.70428,1707,Middle Columbia,1978-10-01,2100-01-01
+Rex River,911,WA,3810,47.30218,-121.60475,1711,Puget Sound,1995-08-28,2100-01-01
+Reynolds Creek,2029,ID,5590,43.28863,-116.84310,1705,Middle Snake,1999-08-31,2100-01-01
+Roaring River,719,OR,4960,43.90098,-122.03063,1709,Willamette,1979-10-01,2100-01-01
+Rock Springs,721,OR,5290,44.00883,-118.83842,1705,Middle Snake,1979-10-01,2100-01-01
+Rocker Peak,722,MT,7960,46.35613,-112.26176,1002,Missouri Headwaters,1967-10-01,2100-01-01
+Rocky Boy,917,MT,4730,48.17478,-109.64728,1005,Milk,1967-10-01,2100-01-01
+S Fork Shields,725,MT,8090,46.08963,-110.43367,1007,Upper Yellowstone,1978-10-01,2100-01-01
+Sacajawea,929,MT,6610,45.87395,-110.92783,1007,Upper Yellowstone,1999-09-30,2100-01-01
+Saddle Mountain,726,OR,3090,45.54475,-123.37331,1709,Willamette,1978-10-01,2100-01-01
+Saddle Mtn.,727,MT,7890,45.69259,-113.96828,1701,Kootenai-Pend Oreille-Spokane,1967-10-01,2100-01-01
+Salmon Meadows,728,WA,4460,48.65518,-119.83830,1702,Upper Columbia,1979-10-01,2100-01-01
+Salt Creek Falls,729,OR,4220,43.61193,-122.11758,1709,Willamette,1979-10-01,2100-01-01
+Santiam Jct.,733,OR,3740,44.43503,-121.94502,1709,Willamette,1978-10-01,2100-01-01
+Sasse Ridge,734,WA,4340,47.38485,-121.06323,1703,Yakima,1983-10-01,2100-01-01
+Satus Pass,1231,WA,3960,45.98797,-120.67734,1707,Middle Columbia,2012-08-23,2100-01-01
+Savage Pass,735,ID,6170,46.46633,-114.63333,1706,Lower Snake,1982-10-01,2100-01-01
+Sawmill Ridge,1068,WA,4640,47.15992,-121.42172,1711,Puget Sound,2006-07-27,2100-01-01
+Schneider Meadows,736,OR,5400,45.00107,-117.16522,1705,Middle Snake,1980-10-01,2100-01-01
+Schwartz Lake,915,ID,8620,44.84618,-113.83732,1706,Lower Snake,1995-09-26,2100-01-01
+Schweitzer Basin,738,ID,6090,48.37428,-116.63917,1701,Kootenai-Pend Oreille-Spokane,1979-10-01,2100-01-01
+Secesh Summit,740,ID,6530,45.18848,-115.97152,1706,Lower Snake,1979-10-01,2100-01-01
+Sedgwick Peak,741,ID,7800,42.52463,-111.95632,1704,Upper Snake,1988-10-01,2100-01-01
+Seine Creek,743,OR,2070,45.52688,-123.29857,1709,Willamette,1979-10-01,2100-01-01
+Sentinel Butte,1043,WA,4680,48.86133,-118.39843,1702,Upper Columbia,2003-08-27,2100-01-01
+Sevenmile Marsh,745,OR,5690,42.69825,-122.14165,1801,Klamath-Northern California Coastal,1979-10-01,2100-01-01
+Shanghi Summit,747,ID,4590,46.56603,-115.74216,1706,Lower Snake,1982-10-01,2100-01-01
+Sheep Canyon,748,WA,3990,46.19325,-122.25393,1708,Lower Columbia,1980-10-01,2100-01-01
+Sheep Mtn.,749,ID,6630,43.21030,-111.68792,1704,Upper Snake,1978-10-01,2100-01-01
+Sherwin,752,ID,3190,46.95028,-116.33972,1701,Kootenai-Pend Oreille-Spokane,1979-10-01,2100-01-01
+Short Creek,753,MT,6990,44.97572,-111.95215,1002,Missouri Headwaters,1985-10-01,2100-01-01
+Shower Falls,754,MT,8060,45.40125,-110.95758,1002,Missouri Headwaters,1964-10-01,2100-01-01
+Silver Creek,756,OR,5750,42.95615,-121.18123,1712,Oregon Closed Basins,1979-10-01,2100-01-01
+Silvies,759,OR,7000,42.75333,-118.68785,1712,Oregon Closed Basins,1978-10-01,2100-01-01
+Skalkaho Summit,760,MT,7260,46.24212,-113.77250,1701,Kootenai-Pend Oreille-Spokane,1966-10-01,2100-01-01
+Skate Creek,1257,WA,3770,46.64336,-121.83044,1708,Lower Columbia,2014-10-15,2100-01-01
+Skookum Creek,912,WA,3320,47.68433,-121.61007,1711,Puget Sound,1995-08-28,2100-01-01
+Slagamelt Lakes,1286,MT,8600,45.36526,-113.71834,1002,Missouri Headwaters,2017-09-14,2100-01-01
+Sleeping Woman,783,MT,6120,47.17902,-114.33371,1701,Kootenai-Pend Oreille-Spokane,1988-10-01,2100-01-01
+Slug Creek Divide,761,ID,7240,42.56248,-111.29797,1704,Upper Snake,1978-10-01,2100-01-01
+Smiley Mountain,926,ID,9540,43.72718,-113.83402,1704,Upper Snake,2001-09-19,2100-01-01
+Smith Ridge,1167,OR,3270,44.30325,-122.04053,1709,Willamette,2011-10-01,2100-01-01
+Snow Mountain,767,OR,6230,43.94885,-119.54013,1712,Oregon Closed Basins,1978-10-01,2100-01-01
+Soldier R.S.,769,ID,5780,43.48407,-114.82692,1704,Upper Snake,1985-10-01,2100-01-01
+Somsen Ranch,770,ID,6830,42.95275,-111.35933,1704,Upper Snake,1978-10-01,2100-01-01
+Sourdough Gulch,985,WA,3960,46.23713,-117.39435,1706,Lower Snake,2000-07-01,2100-01-01
+South Fork Bull Run,925,OR,2690,45.44575,-122.03125,1708,Lower Columbia,1997-09-18,2100-01-01
+South Mtn.,774,ID,6650,42.76476,-116.90029,1705,Middle Snake,1978-10-01,2100-01-01
+Spencer Meadow,776,WA,3400,46.17950,-121.92661,1708,Lower Columbia,1980-10-01,2100-01-01
+Spirit Lake,777,WA,3520,46.26113,-122.17720,1708,Lower Columbia,1983-10-01,2100-01-01
+Spruce Springs,984,WA,5690,46.18287,-117.54155,1706,Lower Snake,2000-07-01,2100-01-01
+Spur Park,781,MT,8080,46.77962,-110.62165,1004,Missouri-Musselshell,1966-10-01,2100-01-01
+Stahl Peak,787,MT,6040,48.90902,-114.86298,1701,Kootenai-Pend Oreille-Spokane,1968-10-01,2100-01-01
+Stampede Pass,788,WA,3850,47.27427,-121.34162,1711,Puget Sound,1979-10-01,2100-01-01
+Starr Ridge,789,OR,5240,44.26423,-119.02162,1712,Oregon Closed Basins,1979-10-01,2100-01-01
+Stevens Pass,791,WA,3940,47.74607,-121.09288,1711,Puget Sound,1979-10-01,2100-01-01
+Stickney Mill,792,ID,7440,43.86117,-114.20902,1704,Upper Snake,1979-10-01,2100-01-01
+Strawberry,794,OR,5760,42.12587,-120.83610,1801,Klamath-Northern California Coastal,1979-10-01,2100-01-01
+Stringer Creek,1009,MT,6550,46.92690,-110.90198,1003,Missouri-Marias,1992-10-01,2100-01-01
+Stryker Basin,1311,MT,6200,48.68005,-114.66365,1701,Kootenai-Pend Oreille-Spokane,2023-09-29,2100-01-01
+Stuart Mountain,901,MT,7270,46.99521,-113.92667,1701,Kootenai-Pend Oreille-Spokane,1994-07-26,2100-01-01
+Summer Rim,800,OR,7080,42.69570,-120.80158,1801,Klamath-Northern California Coastal,1978-10-01,2100-01-01
+Summit Lake,801,OR,5610,43.44907,-122.13808,1707,Middle Columbia,1978-10-01,2100-01-01
+Sun Pass,1078,OR,5400,42.78637,-121.97715,1801,Klamath-Northern California Coastal,2006-06-27,2100-01-01
+Sunset,803,ID,5570,47.55545,-115.82422,1701,Kootenai-Pend Oreille-Spokane,1978-10-01,2100-01-01
+Surprise Lakes,804,WA,4280,46.09497,-121.76345,1708,Lower Columbia,1978-10-01,2100-01-01
+Swamp Creek,975,WA,3930,48.57142,-120.78267,1711,Puget Sound,1999-10-01,2100-01-01
+Swan Lake Mtn,1077,OR,6830,42.41323,-121.68002,1801,Klamath-Northern California Coastal,2006-10-01,2100-01-01
+Swede Peak,805,ID,7640,43.62600,-113.96887,1704,Upper Snake,1978-10-01,2100-01-01
+Swift Creek,1012,WA,4440,46.16380,-122.18402,1708,Lower Columbia,2001-10-01,2100-01-01
+Taylor Butte,810,OR,5030,42.69108,-121.42592,1801,Klamath-Northern California Coastal,1978-10-01,2100-01-01
+Taylor Green,812,OR,5730,45.07707,-117.55067,1706,Lower Snake,1978-10-01,2100-01-01
+Tepee Creek,813,MT,7950,44.78562,-111.71000,1002,Missouri Headwaters,1971-10-01,2100-01-01
+Three Creeks Meadow,815,OR,5680,44.14425,-121.64095,1707,Middle Columbia,1979-10-01,2100-01-01
+Thunder Basin,817,WA,4310,48.52753,-120.98950,1711,Puget Sound,1987-09-30,2100-01-01
+Tinkham Creek,899,WA,3000,47.33198,-121.46975,1711,Puget Sound,1993-10-01,2100-01-01
+Tipton,821,OR,5150,44.65567,-118.42617,1705,Middle Snake,1978-10-01,2100-01-01
+Tizer Basin,893,MT,6880,46.34937,-111.85308,1003,Missouri-Marias,1987-10-01,2100-01-01
+Toketee Airstrip,1044,OR,3240,43.22718,-122.42537,1710,Oregon-Washington Coastal,2003-10-01,2100-01-01
+Touchet,824,WA,5520,46.11868,-117.85050,1707,Middle Columbia,1979-10-01,2100-01-01
+Trinity,1171,WA,2890,48.07471,-120.84989,1702,Upper Columbia,2010-08-18,2100-01-01
+Trinity Mtn.,830,ID,7790,43.62903,-115.43818,1705,Middle Snake,1978-10-01,2100-01-01
+Trough,832,WA,5480,47.23328,-120.29412,1702,Upper Columbia,1978-10-01,2100-01-01
+Twelvemile Creek,835,MT,5530,46.14287,-114.44755,1701,Kootenai-Pend Oreille-Spokane,1967-10-01,2100-01-01
+Twin Lakes,836,MT,6380,46.14380,-114.50560,1701,Kootenai-Pend Oreille-Spokane,1967-10-01,2100-01-01
+Upper Wheeler,841,WA,4330,47.28734,-120.37015,1702,Upper Columbia,1979-10-01,2100-01-01
+Van Wyck,979,ID,4960,44.37665,-116.33660,1705,Middle Snake,2000-10-01,2100-01-01
+Vienna Mine,845,ID,8930,43.79942,-114.85273,1706,Lower Snake,1978-10-01,2100-01-01
+Waldron,847,MT,5640,47.91998,-112.79087,1003,Missouri-Marias,1968-10-01,2100-01-01
+Warm Springs,850,MT,7840,46.27368,-113.16400,1701,Kootenai-Pend Oreille-Spokane,1977-07-01,2100-01-01
+Waterhole,974,WA,5010,47.94485,-123.42594,1711,Puget Sound,1999-09-30,2100-01-01
+Wells Creek,909,WA,4040,48.86610,-121.78976,1711,Puget Sound,1995-08-24,2100-01-01
+West Branch,855,ID,5590,45.07220,-116.45413,1705,Middle Snake,1979-10-01,2100-01-01
+West Yellowstone,924,MT,6680,44.65866,-111.09199,1002,Missouri Headwaters,1966-10-01,2100-01-01
+Whiskey Creek,858,MT,6790,44.61088,-111.14998,1002,Missouri Headwaters,1967-10-01,2100-01-01
+White Elephant,860,ID,7670,44.53267,-111.41085,1704,Upper Snake,1979-10-01,2100-01-01
+White Mill,862,MT,8730,45.04575,-109.90987,1007,Upper Yellowstone,1966-10-01,2100-01-01
+White Pass E.S.,863,WA,4440,46.64142,-121.38153,1703,Yakima,1979-10-01,2100-01-01
+Wildhorse Divide,867,ID,6480,42.75743,-112.47783,1704,Upper Snake,1979-10-01,2100-01-01
+Wilson Creek,871,ID,7110,42.01257,-115.00278,1704,Upper Snake,1989-10-01,2100-01-01
+Wolf Creek,873,OR,5730,45.06704,-118.15185,1705,Middle Snake,1978-10-01,2100-01-01
+Wood Creek,876,MT,5970,47.44847,-112.81428,1003,Missouri-Marias,1978-10-01,2100-01-01
