@@ -65,3 +65,33 @@ hydro_ts |>
     sd_log   = sd(log(gwh))
   ) |>
   arrange(desc(mean_gwh))
+# ---- Extra outputs for the report ----
+snow <- read_csv("data/clean/snowpack.csv", show_col_types = FALSE)
+
+apr_snow <- snow |>
+  filter(month(month) == 4) |>
+  transmute(year = year(month), apr1_swe = swe_index)
+
+summer_hydro <- model_data |>
+  filter(!is.na(gwh), month(month) %in% 5:7) |>
+  group_by(year = year(month)) |>
+  summarise(mjj_gwh = sum(gwh), .groups = "drop")
+
+check <- inner_join(apr_snow, summer_hydro, by = "year")
+write_csv(tibble(cor = cor(check$apr1_swe, check$mjj_gwh)),
+          "output/snow_hydro_cor.csv")
+
+p_scatter <- ggplot(check, aes(apr1_swe, mjj_gwh, label = year)) +
+  geom_point() +
+  geom_text(vjust = -0.6, size = 3) +
+  labs(x = "April 1 snowpack index (inches)", y = "May-July hydro (GWh)")
+ggsave("output/fig_snow_scatter.png", p_scatter, width = 6, height = 3.5)
+
+spread <- hydro_ts |>
+  as_tibble() |>
+  group_by(cal_month = month(month, label = TRUE)) |>
+  summarise(mean_gwh = mean(gwh), sd_gwh = sd(gwh), sd_log = sd(log(gwh)))
+write_csv(spread, "output/spread_by_month.csv")
+
+hydro_ts |> features(gwh, feat_stl) |> write_csv("output/stl_features.csv")
+hydro_ts |> features(gwh, guerrero) |> write_csv("output/guerrero.csv")

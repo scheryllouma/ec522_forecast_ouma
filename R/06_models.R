@@ -52,3 +52,14 @@ cands <- train |>
 
 glance(cands) |> select(.model, AICc)
 augment(cands) |> features(.innov, ljung_box, lag = 24)
+
+# ---- Save model results for the report ----
+tidy(fit) |> write_csv("output/coefficients.csv")
+glance(fit) |>
+  filter(.model %in% c("arima", "dynreg")) |>
+  select(.model, AICc) |>
+  write_csv("output/model_aicc.csv")
+augment(fit) |>
+  features(.innov, ljung_box, lag = 24) |>
+  write_csv("output/ljung_box.csv")
+glance(cands) |> select(.model, AICc) |> write_csv("output/arima_candidates.csv")

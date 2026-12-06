@@ -92,8 +92,6 @@ p_final <- ggplot() +
             colour = "grey40", linetype = "dashed") +
   geom_line(data = final, aes(x = month, y = normal_gwh),
             colour = "darkorange", linetype = "dotted") +
-  labs(x = NULL, y = "GWh",
-       title = "Hydro generation forecast, Oct 2026 - Mar 2027",
-       subtitle = "Blue: regression forecast with empirical 80% interval; grey dashed: ARIMA; orange dotted: 2001-2026 average")
+  labs(x = NULL, y = "GWh")
 p_final
 ggsave("output/fig_final_forecast.png", p_final, width = 8, height = 4)

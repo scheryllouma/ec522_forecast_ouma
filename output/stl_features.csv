@@ -1,0 +1,2 @@
+trend_strength,seasonal_strength_year,seasonal_peak_year,seasonal_trough_year,spikiness,linearity,curvature,stl_e_acf1,stl_e_acf10
+0.5097305132815564,0.7337135949220265,6,9,25377483.37643342,-3306.657729231031,-10341.762635158913,0.40775442783894317,0.33373479663073197
