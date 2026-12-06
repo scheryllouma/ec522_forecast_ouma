@@ -21,9 +21,9 @@ fit <- train |>
   model(
     snaive = SNAIVE(log(gwh)),
     ets    = ETS(log(gwh)),
-    arima  = ARIMA(log(gwh)),
-    dynreg = ARIMA(log(gwh) ~ swe_l3 + nino_l4 + lgas_l4 +
-                     pdq(4, 0, 1) + PDQ(0, 1, 1))
+    arima  = ARIMA(log(gwh) ~ 0 + pdq(1, 0, 1) + PDQ(0, 1, 1)),
+    dynreg = ARIMA(log(gwh) ~ 0 + swe_l3 + nino_l4 + lgas_l4 +
+                     pdq(1, 0, 1) + PDQ(0, 1, 1))
   )
     
 
@@ -35,7 +35,20 @@ fit |> select(arima) |> report()
 fit |> select(dynreg) |> report()
 
 # Residual checks: are the leftovers close to random noise?
-fit |> select(dynreg) |> gg_tsresiduals()
-
+fit |> select(dynreg) |> gg_tsresiduals() 
+p_resid <- fit |> select(dynreg) |> gg_tsresiduals()
+ggsave("output/fig_resid_dynreg.png", p_resid, width = 7, height = 5)
 augment(fit) |>
   features(.innov, ljung_box, lag = 24)
+
+# Compare simpler ARIMA structures (no constant: there is no drift)
+cands <- train |>
+  model(
+    a401 = ARIMA(log(gwh) ~ 0 + pdq(4, 0, 1) + PDQ(0, 1, 1)),
+    a101 = ARIMA(log(gwh) ~ 0 + pdq(1, 0, 1) + PDQ(0, 1, 1)),
+    a200 = ARIMA(log(gwh) ~ 0 + pdq(2, 0, 0) + PDQ(0, 1, 1)),
+    a100 = ARIMA(log(gwh) ~ 0 + pdq(1, 0, 0) + PDQ(0, 1, 1))
+  )
+
+glance(cands) |> select(.model, AICc)
+augment(cands) |> features(.innov, ljung_box, lag = 24)

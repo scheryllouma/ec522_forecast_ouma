@@ -1,0 +1,7 @@
+h,model1,model2,DM,p_value
+1,dynreg,arima,-0.36,0.722
+3,dynreg,arima,-0.23,0.818
+6,dynreg,arima,-0.36,0.72
+1,dynreg,snaive,-5.91,0
+3,dynreg,snaive,-2.93,0.004
+6,dynreg,snaive,-2.12,0.035

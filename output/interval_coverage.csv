@@ -1,0 +1,9 @@
+.model,season,coverage,avg_width
+arima,Aug-Feb,0.88,3353
+dynreg,Aug-Feb,0.87,3193
+ets,Aug-Feb,0.84,4225
+snaive,Aug-Feb,0.83,4491
+arima,Mar-Jul (snowmelt),0.64,4251
+dynreg,Mar-Jul (snowmelt),0.59,4029
+ets,Mar-Jul (snowmelt),0.74,5685
+snaive,Mar-Jul (snowmelt),0.72,5625
