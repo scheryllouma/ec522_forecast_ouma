@@ -11,6 +11,12 @@ format:
     number-sections: true
     fig-pos: "H"
     tbl-pos: "H"
+    include-in-header:
+      text: |
+        \usepackage{placeins}
+        \raggedbottom
+        \usepackage{float}
+        \floatplacement{table}{H}
 execute:
   echo: false
   warning: false
@@ -225,6 +231,8 @@ coefs |>
     kableExtra::kable_styling(latex_options = "HOLD_position")
 ```
 
+\FloatBarrier
+
 @tbl-coefs shows the predictor effects. Because the model is in logs, each estimate is roughly a percentage effect. One more inch of basin snowpack three months earlier raises generation by about 0.7%, and a 1 degree rise in the El Niño index four months earlier lowers it by about 3.7%. Both have the expected signs, but they are only borderline significant on their own. The gas price has no clear effect. Together, the predictors lower the AICc from `r round(aicc$AICc[aicc$.model == "arima"], 1)` to `r round(aicc$AICc[aicc$.model == "dynreg"], 1)`, a modest improvement in the in-sample fit.
 
 **Residual checks.** For a good model, the leftover errors should look like random noise. The Ljung-Box test (24 lags) gives p-values of `r round(lb$lb_pvalue[lb$.model == "arima"], 2)` for ARIMA and `r round(lb$lb_pvalue[lb$.model == "dynreg"], 2)` for the regression, so neither leaves a clear pattern behind. For ETS the p-value is `r round(lb$lb_pvalue[lb$.model == "ets"], 3)`, which means it misses some of the month-to-month persistence. The residual plots are in the appendix.
@@ -247,6 +255,8 @@ acc |>
         align = "llrrrrr")|>
     kableExtra::kable_styling(latex_options = "HOLD_position")
 ```
+
+\FloatBarrier
 
 **Point forecasts.** @tbl-accuracy compares the models at my three horizons, using RMSE and MAE (average size of the misses in GWh) and MASE (errors relative to a seasonal naive forecast, where below 1 is better). The regression with predictors has the lowest RMSE and MAE at every horizon, but plain ARIMA is very close, within about 3% on both measures. Both are much better than the benchmark. At one month ahead their RMSE is about 37% lower than seasonal naive, and at six months ahead it is about 16% lower. ETS beats the benchmark only at one month ahead.
 
@@ -277,6 +287,8 @@ dm |>
     kableExtra::kable_styling(latex_options = "HOLD_position")
 ```
 
+\FloatBarrier
+
 **Formal tests.** @tbl-dm shows Diebold-Mariano tests, which allow for the overlap between forecasts made one month apart. The regression is significantly more accurate than the seasonal naive benchmark at all three horizons. However, it is not significantly more accurate than plain ARIMA, with p-values around 0.7 to 0.8. Once recent generation is known, the predictors do not clearly improve the point forecasts, probably because recent generation already reflects much of the water in the system.
 
 ```{r}
@@ -290,6 +302,8 @@ coverage |>
         align = "lrr")|>
     kableExtra::kable_styling(latex_options = "HOLD_position")
 ```
+
+\FloatBarrier
 
 **Are the intervals honest in each season?** In the exploratory analysis I found that spring is much harder to forecast than fall. @tbl-coverage checks whether the model intervals reflect this. For the two ARIMA models, the 80% intervals contain the actual value about 87 to 88% of the time from August to February, so they are a bit too wide. From March to July they contain it only about 59 to 64% of the time, so they are too narrow, in exactly the season that matters most for revenue. For the final forecast I therefore built the intervals from the model's actual past errors, separately for each season and horizon (Section 6).
 
@@ -317,6 +331,9 @@ include_graphics("output/fig_final_forecast.png")
 {{< pagebreak >}}
 
 # Technical appendix {.unnumbered}
+## Reproducing the results {.unnumbered}
+
+All code and data are in the GitHub repository on the cover page. The README explains how to run the scripts in the `R` folder in order, from the raw data files to every number and figure in this report.
 
 ## STL decomposition {.unnumbered}
 
@@ -336,7 +353,6 @@ include_graphics("output/fig_stl.png")
 include_graphics("output/fig_season.png")
 ```
 
-## Spread of generation by calendar month {.unnumbered}
 
 ```{r}
 #| label: tbl-spread
@@ -349,7 +365,8 @@ spread |>
     kableExtra::kable_styling(latex_options = "HOLD_position")
 ```
 
-## ARIMA structures compared {.unnumbered}
+\FloatBarrier
+
 
 ```{r}
 #| label: tbl-cands
@@ -364,7 +381,9 @@ cands |>
     kableExtra::kable_styling(latex_options = "HOLD_position")
 ```
 
-## Estimated parameters {.unnumbered}
+\FloatBarrier
+
+
 ```{r}
 #| label: tbl-params
 #| tbl-cap: "Estimated parameters of the ARIMA model, the regression with ARIMA errors and the ETS smoothing parameters."
@@ -383,6 +402,8 @@ coefs |>
   kableExtra::kable_styling(latex_options = "HOLD_position")
 ```
 
+\FloatBarrier
+
 ## Residuals of the regression with ARIMA errors {.unnumbered}
 
 ```{r}
@@ -393,7 +414,3 @@ include_graphics("output/fig_resid_dynreg.png")
 ```
 
 The residuals have a steady spread around zero and no clear pattern in their ACF. The histogram is roughly bell-shaped, with a slightly longer left tail from a few large misses in dry years.
-
-## Reproducing the results {.unnumbered}
-
-All code and data are in the GitHub repository on the cover page. The README explains how to run the scripts in the `R` folder in order, from the raw data files to every number and figure in this report.
